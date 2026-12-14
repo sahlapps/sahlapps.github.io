@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hudoor Plus — برنامج البصمة والحضور والمرتبات | Sahl Apps</title>
+<meta name="description" content="Hudoor Plus: حضور وانصراف بالبصمة وبصمة الوش، تطبيق موظف وتطبيق مدير، إجازات وسلف ومرتبات وتقارير. جرّبه مجانًا ٧ أيام.">
+<meta name="theme-color" content="#04202b">
+<link rel="icon" href="../img/hudoor-icon.png">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Kufi Arabic','Segoe UI',Tahoma,sans-serif;background:#04202b;color:#ecfeff;min-height:100vh;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-1;background:radial-gradient(800px 480px at 90% 0%,rgba(20,184,166,.45),transparent),radial-gradient(800px 500px at 5% 100%,rgba(14,165,233,.4),transparent),linear-gradient(160deg,#04202b,#06303a)}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 22px 40px}
+header{position:sticky;top:14px;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:14px;background:rgba(4,32,43,.72);border:1px solid rgba(255,255,255,.16);border-radius:99px;padding:12px 24px;backdrop-filter:blur(10px)}
+.logo{font-size:26px;font-weight:900;color:#ecfeff;text-decoration:none}.logo b{color:#2dd4bf}
+nav{display:flex;gap:20px;align-items:center;font-size:15px}
+nav a{color:#cffafe;text-decoration:none}
+.lang{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#ecfeff;padding:7px 16px;border-radius:99px;cursor:pointer;font:inherit;font-size:14px}
+.cta{background:#2dd4bf;color:#04202b!important;padding:10px 22px;border-radius:99px;font-weight:900;white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;margin:52px 4px 40px}
+.hero h1{font-size:clamp(36px,6vw,56px);line-height:1.3}
+.hero h1 span{background:linear-gradient(90deg,#2dd4bf,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#a5e8ef;font-size:18px;line-height:1.95;margin-top:14px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn-main{background:#2dd4bf;color:#04202b;padding:13px 28px;border-radius:99px;font-weight:900;text-decoration:none}
+.btn-ghost{border:1px solid rgba(94,234,212,.55);color:#5eead4;padding:13px 28px;border-radius:99px;font-weight:800;text-decoration:none}
+.shot{border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.25);box-shadow:0 30px 70px rgba(0,0,0,.5);transform:rotate(-2deg)}
+.shot img{width:100%;display:block}
+.stats{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:14px 20px;text-align:center;min-width:104px}
+.stat b{font-size:23px;color:#5eead4;display:block}.stat span{font-size:12px;color:#a5e8ef}
+h2.sec{font-size:clamp(26px,4vw,36px);margin:44px 0 8px}
+p.sub{color:#a5e8ef;line-height:1.9;margin-bottom:22px}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:22px}
+.feat .ic{font-size:34px;margin-bottom:10px}
+.feat h4{font-size:17px;margin-bottom:6px}
+.feat p{color:#a5e8ef;font-size:14px;line-height:1.85}
+.trial{background:rgba(255,255,255,.06);border:1px solid rgba(94,234,212,.4);border-radius:26px;padding:30px;margin-top:44px;line-height:2;color:#cffafe}
+.trial h2{color:#ecfeff;margin-bottom:8px}
+.cred{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.cred div{background:#04202b;border:1px dashed rgba(94,234,212,.6);border-radius:16px;padding:12px 20px;font-size:17px}
+.cred b{color:#5eead4;direction:ltr;display:inline-block}
+.dl{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.gallery img{width:100%;border-radius:22px;border:1px solid rgba(255,255,255,.18);display:block}
+footer{text-align:center;color:#7fc7cf;margin-top:34px;font-size:14px;line-height:2}
+footer a{color:#5eead4;text-decoration:none}
+@media(max-width:860px){.wrap{padding:16px 14px 32px}header{padding:10px 16px;top:8px}nav a:not(.cta){display:none}.hero{grid-template-columns:1fr;margin:34px 2px 28px;gap:26px}.shot{transform:none}.feats{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.logo{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="wrap">
+<header>
+  <a class="logo" href="../">Sahl <b>Apps</b></a>
+  <nav>
+    <a href="../#programs" data-ar="البرامج" data-en="Programs">البرامج</a>
+    <a href="#trial" data-ar="التجربة" data-en="Trial">التجربة</a>
+    <button class="lang" id="langBtn" type="button">EN</button>
+    <a class="cta" href="https://wa.me/201281154420" target="_blank" rel="noopener" data-ar="اطلب البرنامج" data-en="Order Hudoor Plus">اطلب البرنامج</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1><span data-ar="حضور بالبصمة" data-en="Fingerprint attendance">حضور بالبصمة</span><br><span data-ar="ومرتبات من غير وجع دماغ" data-en="and payroll without the headache">ومرتبات من غير وجع دماغ</span></h1>
+    <p data-ar="Hudoor Plus برنامج حضور وانصراف ومرتبات للورش والشركات الصغيرة: الموظف يسجّل ببصمة إصبعه أو بصمة وشه من موبايله، والمدير يتابع ويوافق ويحسب المرتبات من موبايله أو المتصفح أو الكمبيوتر — وكل حاجة متزامنة لحظيًا." data-en="Hudoor Plus is attendance and payroll software for workshops and small companies: employees clock in with fingerprint or face from their phone, and the manager follows, approves and calculates payroll from mobile, browser or computer — everything synced in real time.">Hudoor Plus برنامج حضور وانصراف ومرتبات للورش والشركات الصغيرة: الموظف يسجّل ببصمة إصبعه أو بصمة وشه من موبايله، والمدير يتابع ويوافق ويحسب المرتبات من موبايله أو المتصفح أو الكمبيوتر — وكل حاجة متزامنة لحظيًا.</p>
+    <div class="hero-btns">
+      <a class="btn-main" href="https://hudoor-public-demo.antotowilliam.workers.dev/" target="_blank" rel="noopener" data-ar="جرّب ٧ أيام مجانًا" data-en="Try free for 7 days">جرّب ٧ أيام مجانًا</a>
+      <a class="btn-ghost" href="#download" data-ar="نزّل التطبيقات" data-en="Download the apps">نزّل التطبيقات</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>٧ أيام</b><span data-ar="تجربة مجانية" data-en="free trial">تجربة مجانية</span></div>
+      <div class="stat"><b data-ar="بصمة ووش" data-en="Finger & face">بصمة ووش</b><span data-ar="تسجيل حضور" data-en="clock-in">تسجيل حضور</span></div>
+      <div class="stat"><b data-ar="عربي/EN" data-en="AR/EN">عربي/EN</b><span data-ar="لغتين" data-en="two languages">لغتين</span></div>
+    </div>
+  </div>
+  <div class="shot"><img src="../img/hudoor.jpg" alt="Hudoor Plus"></div>
+</section>
+
+<h2 class="sec" data-ar="البرنامج بيعمل إيه؟" data-en="What does it do?">البرنامج بيعمل إيه؟</h2>
+<p class="sub" data-ar="كل اللي محتاجه صاحب الشغل والموظف في مكان واحد، من غير جهاز بصمة ولا سيرفر." data-en="Everything the owner and the employee need in one place — no fingerprint device and no server.">كل اللي محتاجه صاحب الشغل والموظف في مكان واحد، من غير جهاز بصمة ولا سيرفر.</p>
+<section class="feats">
+  <div class="feat"><div class="ic">👆</div><h4 data-ar="بصمة إصبع وبصمة وش" data-en="Fingerprint & face">بصمة إصبع وبصمة وش</h4><p data-ar="الموظف يسجّل حضور وانصراف مرة واحدة من موبايله، بصورة حية والمدير يقارنها بصورة التسجيل الأولى." data-en="Employees clock in and out once from their phone, with a live photo the manager compares to the enrollment photo.">الموظف يسجّل حضور وانصراف مرة واحدة من موبايله، بصورة حية والمدير يقارنها بصورة التسجيل الأولى.</p></div>
+  <div class="feat"><div class="ic">📱</div><h4 data-ar="تطبيق موظف وتطبيق مدير" data-en="Employee & manager apps">تطبيق موظف وتطبيق مدير</h4><p data-ar="تطبيقين أندرويد حقيقيين، ونسخة متصفح وويندوز وآيفون — وكلهم على نفس البيانات." data-en="Two real Android apps, plus browser, Windows and iPhone versions — all on the same data.">تطبيقين أندرويد حقيقيين، ونسخة متصفح وويندوز وآيفون — وكلهم على نفس البيانات.</p></div>
+  <div class="feat"><div class="ic">💰</div><h4 data-ar="مرتبات وأقساط وسلف" data-en="Payroll, loans & installments">مرتبات وأقساط وسلف</h4><p data-ar="حساب المرتب بالتأخير والإضافي والخصومات والمكافآت والسلف، وتقرير شهري عربي للمحاسب." data-en="Payroll with lateness, overtime, deductions, bonuses and loans, plus a monthly Arabic report for the accountant.">حساب المرتب بالتأخير والإضافي والخصومات والمكافآت والسلف، وتقرير شهري عربي للمحاسب.</p></div>
+  <div class="feat"><div class="ic">🏖️</div><h4 data-ar="إجازات وطلبات" data-en="Leave & requests">إجازات وطلبات</h4><p data-ar="الموظف يطلب إجازة أو سلفة أو تصحيح من التطبيق، والمدير يوافق أو يرفض من موبايله." data-en="Employees request leave, loans or corrections in the app; the manager approves or rejects from their phone.">الموظف يطلب إجازة أو سلفة أو تصحيح من التطبيق، والمدير يوافق أو يرفض من موبايله.</p></div>
+  <div class="feat"><div class="ic">📍</div><h4 data-ar="مكان الشغل والتنبيهات" data-en="Workplace location & alerts">مكان الشغل والتنبيهات</h4><p data-ar="تسجيل من نطاق مكان الشغل، وتنبيه فوري للمدير بأي تسجيل جديد أو طلب مستني موافقة." data-en="Clock-in within the workplace range, with instant manager alerts for new registrations and pending requests.">تسجيل من نطاق مكان الشغل، وتنبيه فوري للمدير بأي تسجيل جديد أو طلب مستني موافقة.</p></div>
+  <div class="feat"><div class="ic">📊</div><h4 data-ar="تقارير وصلاحيات" data-en="Reports & permissions">تقارير وصلاحيات</h4><p data-ar="حاضر وغايب ومتأخر كل يوم، مقارنة مرتبات، تصدير PDF وإكسل، وكل مدير بيوزر وصلاحياته." data-en="Daily present/absent/late, salary comparison, PDF and Excel export, and per-manager users with permissions.">حاضر وغايب ومتأخر كل يوم، مقارنة مرتبات، تصدير PDF وإكسل، وكل مدير بيوزر وصلاحياته.</p></div>
+</section>
+
+<section class="trial" id="trial">
+  <h2 data-ar="جرّبه بنفسك — ٧ أيام مجانًا" data-en="Try it yourself — free for 7 days">جرّبه بنفسك — ٧ أيام مجانًا</h2>
+  <p data-ar="التجربة نسخة لوحدها ببيانات وهمية، وكل زائر بياناته معزولة عن غيره. التجربة بتقعد ٧ أيام فقط من أول دخول، وبعدها البيانات التجريبية بتتمسح وتتلغي النسخة." data-en="The trial is a separate copy with sample data, and every visitor's data is isolated. The trial lasts 7 days only from first login; after that the trial data is deleted and the copy expires.">التجربة نسخة لوحدها ببيانات وهمية، وكل زائر بياناته معزولة عن غيره. التجربة بتقعد ٧ أيام فقط من أول دخول، وبعدها البيانات التجريبية بتتمسح وتتلغي النسخة.</p>
+  <div class="cred">
+    <div><span data-ar="اسم المستخدم:" data-en="Username:">اسم المستخدم:</span> <b>admin</b></div>
+    <div><span data-ar="كلمة السر:" data-en="Password:">كلمة السر:</span> <b>123446</b></div>
+  </div>
+  <p data-ar="بعد ما تدخل التجربة من المتصفح هتلاقي «لينك الربط» — انسخه وحطه في خانة لينك الربط في تطبيق المدير وتطبيق الموظف، كده التلاتة على نفس بيانات التجربة ومتزامنين." data-en="After entering the browser trial you will find a connection link — copy it into the connection-link field in both the manager and employee apps, so all three share the same trial data in sync.">بعد ما تدخل التجربة من المتصفح هتلاقي «لينك الربط» — انسخه وحطه في خانة لينك الربط في تطبيق المدير وتطبيق الموظف، كده التلاتة على نفس بيانات التجربة ومتزامنين.</p>
+  <div class="dl">
+    <a class="btn-main" href="https://hudoor-public-demo.antotowilliam.workers.dev/" target="_blank" rel="noopener" data-ar="افتح التجربة في المتصفح" data-en="Open the browser trial">افتح التجربة في المتصفح</a>
+  </div>
+</section>
+
+<section class="trial" id="download">
+  <h2 data-ar="نزّل تطبيقات التجربة" data-en="Download the trial apps">نزّل تطبيقات التجربة</h2>
+  <p data-ar="تطبيق الموظف لتسجيل الحضور بالبصمة والوش وطلب الإجازات والسلف، وتطبيق المدير للموافقات والمرتبات والتقارير. الدخول في التجربة بنفس اسم المستخدم وكلمة السر اللي فوق." data-en="The employee app for fingerprint/face clock-in and leave/loan requests, and the manager app for approvals, payroll and reports. Trial login uses the username and password above.">تطبيق الموظف لتسجيل الحضور بالبصمة والوش وطلب الإجازات والسلف، وتطبيق المدير للموافقات والمرتبات والتقارير. الدخول في التجربة بنفس اسم المستخدم وكلمة السر اللي فوق.</p>
+  <div class="dl">
+    <a class="btn-main" href="../downloads/hudoor-employee-trial.apk" download data-ar="⬇ تطبيق الموظف (APK)" data-en="⬇ Employee app (APK)">⬇ تطبيق الموظف (APK)</a>
+    <a class="btn-ghost" href="../downloads/hudoor-manager-trial.apk" download data-ar="⬇ تطبيق المدير (APK)" data-en="⬇ Manager app (APK)">⬇ تطبيق المدير (APK)</a>
+  </div>
+</section>
+
+<h2 class="sec" data-ar="صور من البرنامج" data-en="Screenshots">صور من البرنامج</h2>
+<section class="gallery">
+  <img src="../img/hudoor-trial-login.jpg" alt="Hudoor Plus trial">
+  <img src="../img/hudoor-mobile.jpg" alt="Hudoor Plus mobile app">
+</section>
+
+<footer>
+  © Sahl Apps — Kirles William<br>
+  <a href="../medsuite/">MedSuite</a> · <a href="./">Hudoor Plus</a> · <a href="../distribution-program/" data-ar="برنامج التوزيع" data-en="Distribution Program">برنامج التوزيع</a>
+</footer>
+</div>
+<script>
+(function(){
+  var btn=document.getElementById('langBtn');
+  function apply(lang){
+    document.documentElement.lang=lang;
+    document.documentElement.dir=(lang==='ar')?'rtl':'ltr';
+    document.querySelectorAll('[data-ar]').forEach(function(el){
+      el.textContent=(lang==='ar')?el.getAttribute('data-ar'):el.getAttribute('data-en');
+    });
+    btn.textContent=(lang==='ar')?'EN':'عربي';
+    try{localStorage.setItem('sahl_lang',lang);}catch(e){}
+  }
+  var saved='ar';
+  try{saved=localStorage.getItem('sahl_lang')||'ar';}catch(e){}
+  apply(saved==='en'?'en':'ar');
+  btn.addEventListener('click',function(){apply(document.documentElement.lang==='ar'?'en':'ar');});
+})();
+</script>
+</body>
+</html>
